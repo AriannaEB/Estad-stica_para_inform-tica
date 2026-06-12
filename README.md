@@ -1,1 +1,1 @@
-# Estad-stica_para_inform-tica
+# Estadistica_para_informatica
